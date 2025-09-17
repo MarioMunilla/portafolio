@@ -1,0 +1,17 @@
+<a
+  *ngIf="link; else plainCard"
+  class="card"
+  [href]="link"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <h3>{{ title }}</h3>
+  <p *ngIf="description">{{ description }}</p>
+</a>
+
+<ng-template #plainCard>
+  <div class="card">
+    <h3>{{ title }}</h3>
+    <p *ngIf="description">{{ description }}</p>
+  </div>
+</ng-template>
